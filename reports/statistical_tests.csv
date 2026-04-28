@@ -1,0 +1,3 @@
+test,statistic,p_value
+Welch t-test,-4.317737006401849,1.6535205964378267e-05
+Mann-Whitney U,70124.0,7.021511398990243e-303
