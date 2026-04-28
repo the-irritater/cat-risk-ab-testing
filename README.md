@@ -1,5 +1,9 @@
 # Catastrophe Risk A/B Testing for Insurance Pricing
 
+**Author:** Sanman Kadam  
+**Project description:** A business-focused insurance analytics project that uses A/B testing, Monte Carlo simulation, and catastrophe-risk metrics to compare flat pricing with risk-based pricing.  
+**Topics:** `insurance-analytics`, `ab-testing`, `catastrophe-risk`, `monte-carlo-simulation`, `risk-modelling`, `python`, `streamlit`, `data-science`
+
 This project analyzes how catastrophe-risk factors influence insurance pricing outcomes using A/B testing, Monte Carlo simulation, and statistical modelling. It compares flat premium pricing against risk-based pricing to support a real business decision: **which pricing strategy better protects profitability when rare but severe losses occur?**
 
 ![Business impact comparison](assets/business_impact.png)
