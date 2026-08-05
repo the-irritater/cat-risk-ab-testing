@@ -44,7 +44,7 @@ The business should prioritize risk-based pricing for catastrophe-exposed segmen
 ## Results
 
 | Metric | Flat Pricing | Risk-Based Pricing | Impact |
-|---|---:|---:|---:|
+|-|-:|-:|-:|
 | Mean total premium | INR 149.8M | INR 186.6M | +INR 36.8M |
 | Expected claim loss | INR 48.3M | INR 47.8M | -INR 0.4M |
 | Mean profit | INR 101.5M | INR 138.7M | +INR 37.2M |
@@ -56,7 +56,7 @@ The business should prioritize risk-based pricing for catastrophe-exposed segmen
 Statistical tests on simulated portfolio profit:
 
 | Test | Statistic | P-value |
-|---|---:|---:|
+|-|-:|-:|
 | Welch t-test | -4.3177 | 0.000017 |
 | Mann-Whitney U | 70,124 | < 0.000001 |
 
@@ -78,30 +78,30 @@ Statistical tests on simulated portfolio profit:
 
 ```text
 cat-risk-ab-testing/
-|-- README.md
-|-- notebooks/
-|   `-- cat_risk_ab_testing.ipynb
-|-- data/
-|   `-- synthetic_policy_portfolio.csv
-|-- assets/
-|   |-- business_impact.png
-|   |-- loss_distribution.png
-|   `-- profit_distribution.png
-|-- reports/
-|   |-- statistical_tests.csv
-|   `-- strategy_risk_summary.csv
-|-- scripts/
-|   `-- run_analysis.py
-|-- src/
-|   |-- data_generation.py
-|   |-- metrics.py
-|   |-- simulation.py
-|   `-- visualization.py
-|-- app/
-|   `-- streamlit_app.py
-|-- tests/
-|   `-- test_pipeline.py
-`-- requirements.txt
+|- README.md
+|- notebooks/
+|   `- cat_risk_ab_testing.ipynb
+|- data/
+|   `- synthetic_policy_portfolio.csv
+|- assets/
+|   |- business_impact.png
+|   |- loss_distribution.png
+|   `- profit_distribution.png
+|- reports/
+|   |- statistical_tests.csv
+|   `- strategy_risk_summary.csv
+|- scripts/
+|   `- run_analysis.py
+|- src/
+|   |- data_generation.py
+|   |- metrics.py
+|   |- simulation.py
+|   `- visualization.py
+|- app/
+|   `- streamlit_app.py
+|- tests/
+|   `- test_pipeline.py
+`- requirements.txt
 ```
 
 ## How to Run

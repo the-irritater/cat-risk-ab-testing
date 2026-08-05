@@ -36,7 +36,7 @@ def plot_loss_distribution(aggregated: pd.DataFrame):
         label = STRATEGY_LABELS[strategy]
         ax.hist(g["total_claim"], bins=35, alpha=0.46, color=color, label=label)
         var_95 = g["total_claim"].quantile(0.95)
-        ax.axvline(var_95, color=color, linestyle="--", linewidth=2)
+        ax.axvline(var_95, color=color, linestyle="-", linewidth=2)
         ax.text(var_95, ax.get_ylim()[1] * 0.90, "95% VaR", color=color, rotation=90)
 
     ax.set_title("Catastrophe Loss Tail Risk by Pricing Strategy", fontweight="bold")
@@ -56,7 +56,7 @@ def plot_profit_distribution(aggregated: pd.DataFrame):
         label = STRATEGY_LABELS[strategy]
         ax.hist(g["total_profit"], bins=35, alpha=0.46, color=color, label=label)
         mean_profit = g["total_profit"].mean()
-        ax.axvline(mean_profit, color=color, linestyle="--", linewidth=2)
+        ax.axvline(mean_profit, color=color, linestyle="-", linewidth=2)
         ax.text(
             mean_profit,
             ax.get_ylim()[1] * 0.88,
